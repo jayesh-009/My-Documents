@@ -1,0 +1,22 @@
+packages dekhane le liye >>>>>>>>pip freeze
+
+
+create project on vs code>>>>.
+
+in d path>>> cmd d:/ enter and open cmd window
+
+create folder in d drive django
+
+and then select path and first type cmd >>cmd D:\Django
+
+type cmd before the path ,,,like cmd D:\Django
+
+
+open cmd win type command
+
+1] django-admin startproject project name
+
+2] python manage.py runserver 9303
+
+
+

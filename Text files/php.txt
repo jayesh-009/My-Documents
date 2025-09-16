@@ -1,0 +1,7 @@
+start apache and mysql server on xampp
+
+
+type localhost in google and enter :  open phpadmin panel
+
+
+type localhost/foldernameproject and enter and open the file on chrome

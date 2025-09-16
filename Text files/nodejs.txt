@@ -1,0 +1,29 @@
+create new folder anywhre and save then select path and before path type cmd
+
+open cmd window
+
+then type code. and enter
+
+
+open vs code 
+
+
+create new file in vs code folder
+
+type this file 
+
+consol.log("Jayesh")
+
+console.warn("jk")
+
+open new terminal
+
+and type :----    node .\filename.js
+
+show output on window
+
+ node main.js
+
+
+
+install thunder client for post request
